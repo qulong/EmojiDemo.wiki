@@ -3,7 +3,8 @@
 > https://www.jianshu.com/p/46fcd46ad901?from=singlemessage(他EmojiFontManger过时了不能用)
 > 这个方法是把输入法输入的表情通过表情code码，查找相应的IOS表情，从而实现替换
 需要下载一个IOS 表情包；
-*把NotoColorEmoji.ttf  放入项目的aasets文件夹里面
+
+* 把NotoColorEmoji.ttf  放入项目的aasets文件夹里面
 * 1使用方法：MyApplication 的onCreate中初始化 EmojiFontManger.initDefault(getAssets(),"NotoColorEmoji.ttf");
 * 2把需要显示emoji的view传入 setFontsTypeface(textview/edittext)
 #
